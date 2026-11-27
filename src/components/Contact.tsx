@@ -1,0 +1,38 @@
+import Button from './ui/Button'
+
+function Contact() {
+  return (
+    <section
+      id="contact"
+      aria-labelledby="contact-title"
+      className="px-5 py-20 text-center sm:py-24 lg:py-28"
+    >
+      <div className="mx-auto max-w-4xl">
+        <h2
+          id="contact-title"
+          className="font-display text-[clamp(2.75rem,7vw,5.5rem)] leading-[0.95] text-navy"
+        >
+          Let&apos;s Make Your Social Media Grow
+        </h2>
+        <p className="mt-5 text-lg font-semibold text-navy sm:text-xl">
+          Ready to Grow Your Brand?
+        </p>
+        <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-navy sm:text-base">
+          Siap mengembangkan brand Anda melalui strategi dan konten media sosial
+          yang tepat? Mari mulai percakapan dan rencanakan langkah berikutnya
+          bersama Social Grow.
+        </p>
+        <Button
+          href="https://wa.me/6287824962012"
+          target="_blank"
+          rel="noreferrer"
+          className="mt-7"
+        >
+          Let&apos;s Grow Together
+        </Button>
+      </div>
+    </section>
+  )
+}
+
+export default Contact
