@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Londrina+Solid&family=Poppins:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-lavender: #e4c9f5;
+  --color-periwinkle: #7b73f5;
+  --color-lime: #e6f076;
+  --color-navy: #0b0f5c;
+  --color-violet-deep: #8239ee;
+  --color-rating-yellow: #f5c842;
+
+  --font-display: 'Londrina Solid', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+:root {
+  font-family: var(--font-body);
+  color: var(--color-navy);
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 11px 32px;
+}
+
+.navbar-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar-link {
+  display: inline-flex;
+  min-width: 96px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 20px;
+  border-radius: 9999px;
+  background-color: var(--color-periwinkle);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.navbar-link:hover {
+  background-color: #6b63e8;
+  transform: translateY(-2px);
+}
+
+.navbar-link:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 2px;
+}
+
+@media (max-width: 767px) {
+  .navbar-container {
+    padding: 10px 20px;
+  }
+
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 20px 20px;
+    background-color: var(--color-lavender);
+  }
+
+  .navbar-links.is-open {
+    display: flex;
+  }
+
+  .navbar-link {
+    min-width: 90px;
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+}
