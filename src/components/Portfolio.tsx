@@ -8,6 +8,14 @@ import craftImage5 from '../assets/craft-brand/image-05.jpeg'
 import craftImage6 from '../assets/craft-brand/image-06.jpeg'
 import craftImage7 from '../assets/craft-brand/image-07.jpeg'
 import craftImage8 from '../assets/craft-brand/image-08.jpeg'
+import propertyImage1 from '../assets/property/image-01.jpeg'
+import propertyImage2 from '../assets/property/image-02.jpeg'
+import propertyImage3 from '../assets/property/image-03.jpeg'
+import propertyImage4 from '../assets/property/image-04.jpeg'
+import propertyImage5 from '../assets/property/image-05.jpeg'
+import propertyImage6 from '../assets/property/image-06.jpeg'
+import propertyImage7 from '../assets/property/image-07.jpeg'
+import propertyImage8 from '../assets/property/image-08.jpeg'
 
 type PortfolioProject = {
   title: string
@@ -46,7 +54,16 @@ const projects: PortfolioProject[] = [
     detail:
       'Visual dan konten digital yang menonjolkan nilai properti serta membantu calon pembeli mengenal setiap ruang.',
     starPosition: 'bottom-left',
-    images: [null, null, null, null, null, null, null, null],
+    images: [
+      propertyImage1,
+      propertyImage2,
+      propertyImage3,
+      propertyImage4,
+      propertyImage5,
+      propertyImage6,
+      propertyImage7,
+      propertyImage8,
+    ],
   },
 ]
 
