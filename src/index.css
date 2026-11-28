@@ -57,4 +57,127 @@ section#contact {
     transition-duration: 0.01ms !important;
     transition-delay: 0ms !important;
   }
+
+  #home *,
+  #home *::before,
+  #home *::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  .hero-entry,
+  .hero-collage-entry,
+  .hero-star-float,
+  .hero-marquee-track {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-collage-card:hover {
+    transform: none !important;
+  }
+}
+
+.hero-dot-pattern {
+  background-image: radial-gradient(rgba(11, 15, 92, 0.1) 0.75px, transparent 0.75px);
+  background-size: 24px 24px;
+  opacity: 0.3;
+}
+
+.hero-highlight {
+  isolation: isolate;
+}
+
+.hero-highlight::after {
+  position: absolute;
+  z-index: -1;
+  right: -0.02em;
+  bottom: 0.03em;
+  left: -0.02em;
+  height: 0.46em;
+  border-radius: 0.12em;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    transparent 12%,
+    var(--color-lime) 12%,
+    var(--color-lime) 100%
+  );
+  content: '';
+}
+
+.hero-entry {
+  animation: hero-fade-rise 650ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hero-collage-entry {
+  animation: hero-collage-in 800ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hero-collage-card {
+  transition: transform 300ms ease, rotate 300ms ease;
+}
+
+.hero-collage-card:hover {
+  transform: translateY(-0.5rem);
+  rotate: 0deg;
+}
+
+.hero-star-float {
+  animation: hero-star-float 7s ease-in-out infinite;
+}
+
+.hero-star-float-slow {
+  animation-duration: 8s;
+  animation-delay: -2s;
+}
+
+.hero-marquee-track {
+  animation: hero-marquee 25s linear infinite;
+}
+
+.hero-marquee:hover .hero-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes hero-fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-collage-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hero-star-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  50% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+}
+
+@keyframes hero-marquee {
+  to {
+    transform: translateX(-50%);
+  }
 }
