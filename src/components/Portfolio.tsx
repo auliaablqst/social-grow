@@ -8,6 +8,7 @@ import craftImage5 from '../assets/craft-brand/image-05.jpeg'
 import craftImage6 from '../assets/craft-brand/image-06.jpeg'
 import craftImage7 from '../assets/craft-brand/image-07.jpeg'
 import craftImage8 from '../assets/craft-brand/image-08.jpeg'
+import craftCover from '../assets/craft-brand/cover.jpeg'
 import propertyImage1 from '../assets/property/image-01.jpeg'
 import propertyImage2 from '../assets/property/image-02.jpeg'
 import propertyImage3 from '../assets/property/image-03.jpeg'
@@ -16,6 +17,7 @@ import propertyImage5 from '../assets/property/image-05.jpeg'
 import propertyImage6 from '../assets/property/image-06.jpeg'
 import propertyImage7 from '../assets/property/image-07.jpeg'
 import propertyImage8 from '../assets/property/image-08.jpeg'
+import propertyCover from '../assets/property/cover.jpeg'
 
 type PortfolioProject = {
   title: string
@@ -23,6 +25,7 @@ type PortfolioProject = {
   summary: string
   detail: string
   starPosition: 'top-right' | 'bottom-left'
+  coverImage: string
   images: (string | null)[]
 }
 
@@ -35,6 +38,7 @@ const projects: PortfolioProject[] = [
     detail:
       'Eksplorasi visual dan strategi konten untuk membawa karakter brand craft ke setiap platform.',
     starPosition: 'top-right',
+    coverImage: craftCover,
     images: [
       craftImage1,
       craftImage2,
@@ -54,6 +58,7 @@ const projects: PortfolioProject[] = [
     detail:
       'Visual dan konten digital yang menonjolkan nilai properti serta membantu calon pembeli mengenal setiap ruang.',
     starPosition: 'bottom-left',
+    coverImage: propertyCover,
     images: [
       propertyImage1,
       propertyImage2,
@@ -95,21 +100,13 @@ function Portfolio() {
               <p className="mt-2 text-sm leading-relaxed sm:text-base">
                 {project.summary}
               </p>
-              {project.images[0] ? (
-                <div className="mt-6 aspect-[16/10] w-full overflow-hidden rounded-2xl">
-                  <img
-                    src={project.images[0]}
-                    alt={`${project.title} project cover`}
-                    className="h-full w-full object-cover"
-                  />
-                </div>
-              ) : (
-                <div
-                  role="img"
-                  aria-label={`${project.title} project image placeholder`}
-                  className="mt-6 aspect-[16/10] w-full rounded-2xl bg-lime"
+              <div className="mt-6 aspect-[16/10] w-full overflow-hidden rounded-2xl">
+                <img
+                  src={project.coverImage}
+                  alt={`${project.title} project cover`}
+                  className="h-full w-full object-cover"
                 />
-              )}
+              </div>
             </article>
           ))}
         </div>
