@@ -1,3 +1,5 @@
+import Logo from './Logo'
+
 const serviceLinks = [
   'Social Media Management',
   'Content Creation',
@@ -19,13 +21,7 @@ function Footer() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-10 md:grid-cols-[1fr_2fr] lg:gap-16">
           <div>
-            <div
-              role="img"
-              aria-label="Logo placeholder"
-              className="flex h-14 w-36 items-center justify-center rounded-xl border border-dashed border-navy/40 font-display text-2xl"
-            >
-              [Logo]
-            </div>
+            <Logo />
           </div>
 
           <div className="grid gap-8 sm:grid-cols-3">
