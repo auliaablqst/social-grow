@@ -6,7 +6,7 @@ function Hero() {
     <section
       id="home"
       aria-labelledby="hero-title"
-      className="relative isolate flex min-h-[31rem] items-center justify-center overflow-hidden bg-white px-5 py-24 md:min-h-[38rem] lg:min-h-[calc(100svh-3.5rem)]"
+      className="relative isolate flex min-h-[31rem] items-center justify-center overflow-hidden bg-white px-5 pb-24 pt-36 md:min-h-[38rem] md:pt-40 lg:min-h-[calc(100svh-3.5rem)]"
     >
       <Starburst
         color="var(--color-lime)"
