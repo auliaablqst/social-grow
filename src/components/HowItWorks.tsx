@@ -1,23 +1,5 @@
 import SectionLabel from './ui/SectionLabel'
-
-const steps = [
-  {
-    title: 'Consultation',
-    description: 'Memahami kebutuhan, karakter, dan tujuan bisnis klien.',
-  },
-  {
-    title: 'Planning',
-    description: 'Menyusun konsep, strategi, dan perencanaan konten.',
-  },
-  {
-    title: 'Creation',
-    description: 'Membuat desain dan konten sesuai identitas brand.',
-  },
-  {
-    title: 'Evaluation',
-    description: 'Melakukan revisi, publikasi, dan evaluasi hasil.',
-  },
-]
+import { howItWorksSteps } from '../data/howItWorksSteps'
 
 function HowItWorks() {
   return (
@@ -40,12 +22,12 @@ function HowItWorks() {
         </p>
 
         <ol className="mt-14 grid gap-8 md:grid-cols-4 md:gap-0">
-          {steps.map((step, index) => (
+          {howItWorksSteps.map((step, index) => (
             <li
               key={step.title}
               className="relative grid grid-cols-[3rem_minmax(0,1fr)] items-start gap-x-4 md:flex md:flex-col md:items-center"
             >
-              {index < steps.length - 1 && (
+              {index < howItWorksSteps.length - 1 && (
                 <span
                   aria-hidden="true"
                   className="absolute bottom-[-2rem] left-6 top-12 w-px bg-periwinkle md:bottom-auto md:left-[calc(50%+1.5rem)] md:right-[calc(-50%+1.5rem)] md:top-6 md:h-px md:w-auto"
