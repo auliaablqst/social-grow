@@ -44,7 +44,7 @@ section#service,
 section#portofolio,
 section#review,
 section#contact {
-  scroll-margin-top: 7rem;
+  scroll-margin-top: 5rem;
 }
 
 @media (prefers-reduced-motion: reduce) {
