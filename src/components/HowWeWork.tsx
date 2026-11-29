@@ -28,12 +28,12 @@ function HowWeWork() {
   return (
     <section
       aria-labelledby="collaboration-title"
-      className="px-5 py-20 sm:py-24 lg:py-28"
+      className="section-y px-5"
     >
       <div className="mx-auto max-w-7xl">
         <SectionLabel>How we work</SectionLabel>
 
-        <div className="mt-6 rounded-3xl bg-periwinkle px-5 py-8 text-center text-white sm:px-10 sm:py-10">
+        <div className="mt-10 rounded-3xl bg-periwinkle px-5 py-8 text-center text-white md:mt-12 sm:px-10 sm:py-10">
           <h2
             id="collaboration-title"
             className="font-display text-[clamp(1.75rem,4vw,2.75rem)] leading-tight"
@@ -48,11 +48,11 @@ function HowWeWork() {
           </p>
         </div>
 
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        <div className="mt-10 grid grid-cols-1 justify-items-center gap-5 md:mt-12 md:grid-cols-3 lg:gap-8">
           {cards.map((card) => (
             <article
               key={card.title}
-              className={`flex min-h-56 flex-col items-center rounded-2xl px-6 py-6 text-center shadow-sm ${card.color}`}
+              className={`mx-auto flex min-h-56 w-full max-w-96 flex-col items-center rounded-2xl px-6 py-6 text-center shadow-sm ${card.color}`}
             >
               <div className="flex h-12 w-full items-center">
                 {card.hasIcon && (
