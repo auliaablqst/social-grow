@@ -21,7 +21,7 @@ function Footer() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-10 md:grid-cols-[1fr_2fr] lg:gap-16">
           <div>
-            <Logo />
+            <Logo size="md" />
           </div>
 
           <div className="grid gap-8 sm:grid-cols-3">
