@@ -1,56 +1,6 @@
 import SectionLabel from './ui/SectionLabel'
-import ServiceCard, { type ServiceCardProps } from './ServiceCard'
-import socialMediaManagementImage from '../assets/services/social-media-management.png'
-import contentCreationImage from '../assets/services/content-creation.png'
-import socialMediaStrategyImage from '../assets/services/social-media-strategy.png'
-
-const services: ServiceCardProps[] = [
-  {
-    title: '01. Social Media Management',
-    image: socialMediaManagementImage,
-    imageAlt: 'Ilustrasi layanan Social Media Management',
-    imageWidth: 1221,
-    imageHeight: 1288,
-    description:
-      'Kelola kehadiran media sosial brand secara konsisten agar tetap terhubung dengan audiens.',
-    included: [
-      'Perencanaan kalender konten',
-      'Penjadwalan dan publikasi konten',
-      'Pengelolaan interaksi audiens',
-      'Laporan performa bulanan',
-    ],
-  },
-  {
-    title: '02. Content Creation',
-    image: contentCreationImage,
-    imageAlt: 'Ilustrasi layanan Content Creation',
-    imageWidth: 1237,
-    imageHeight: 1272,
-    description:
-      'Konten kreatif yang selaras dengan karakter brand dan kebutuhan audiens.',
-    included: [
-      'Ide dan konsep konten',
-      'Desain visual untuk media sosial',
-      'Caption dan copywriting',
-      'Penyesuaian format per platform',
-    ],
-  },
-  {
-    title: '03. Social Media Strategy',
-    image: socialMediaStrategyImage,
-    imageAlt: 'Ilustrasi layanan Social Media Strategy',
-    imageWidth: 1221,
-    imageHeight: 1289,
-    description:
-      'Strategi berbasis tujuan brand untuk memperkuat jangkauan dan pertumbuhan digital.',
-    included: [
-      'Audit akun dan kompetitor',
-      'Riset audiens dan platform',
-      'Pilar konten dan arah komunikasi',
-      'Rekomendasi dan evaluasi performa',
-    ],
-  },
-]
+import ServiceCard from './ServiceCard'
+import { services } from '../data/services'
 
 function Service() {
   return (

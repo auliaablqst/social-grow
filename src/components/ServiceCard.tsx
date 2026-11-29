@@ -1,12 +1,6 @@
-export type ServiceCardProps = {
-  title: string
-  image: string
-  imageAlt: string
-  imageWidth: number
-  imageHeight: number
-  description: string
-  included: string[]
-}
+import type { Service } from '../data/services'
+
+export type ServiceCardProps = Service
 
 function ServiceCard({
   title,
