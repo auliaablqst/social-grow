@@ -29,7 +29,7 @@ const whatsappUrl = 'https://wa.me/6287824962012'
 function getLinkClasses(item: NavigationItem, activeId: string) {
   const active = item.id === activeId
 
-  return `relative z-10 inline-flex min-h-11 items-center justify-center rounded-full px-3 py-2.5 text-[13px] font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy xl:px-3.5 xl:text-sm ${
+  return `relative z-10 inline-flex min-h-9 items-center justify-center rounded-full px-3 py-1.5 text-sm font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy xl:px-3.5 ${
     active ? 'text-periwinkle' : 'text-navy hover:text-periwinkle'
   }`
 }
@@ -124,13 +124,13 @@ function Navbar() {
   }
 
   return (
-    <header className="floating-navbar pointer-events-none fixed inset-x-0 top-4 z-50">
+    <header className="floating-navbar pointer-events-none fixed inset-x-0 top-3 z-50">
       <nav
         ref={navRef}
         aria-label="Navigasi utama"
-        className="pointer-events-auto relative mx-auto flex w-[calc(100%-1.5rem)] max-w-6xl items-center justify-between gap-2 rounded-full border border-lavender/70 bg-white/80 px-3 py-2.5 shadow-[0_12px_35px_rgba(11,15,92,0.12)] backdrop-blur-md sm:gap-3 sm:px-5 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-4"
+        className="pointer-events-auto relative mx-auto flex h-12 w-[calc(100%-1.5rem)] max-w-6xl items-center justify-between gap-2 rounded-full border border-lavender/70 bg-white/80 px-3 shadow-[0_12px_35px_rgba(11,15,92,0.12)] backdrop-blur-md sm:gap-3 sm:px-5 lg:grid lg:h-[52px] lg:grid-cols-[1fr_auto_1fr] lg:gap-4"
       >
-        <Logo className="max-[374px]:gap-1.5" />
+        <Logo size="sm" />
 
         <ul
           ref={desktopMenuRef}
@@ -168,7 +168,7 @@ function Navbar() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden min-h-11 justify-self-end items-center rounded-full bg-periwinkle px-5 py-2.5 text-sm font-medium text-white transition-colors duration-200 hover:bg-[#6b63e8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy lg:inline-flex"
+          className="hidden min-h-9 justify-self-end items-center rounded-full bg-periwinkle px-5 py-2 text-sm font-medium text-white transition-colors duration-200 hover:bg-[#6b63e8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy lg:inline-flex"
         >
           Let&apos;s Grow Together
         </a>

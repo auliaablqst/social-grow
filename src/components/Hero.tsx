@@ -7,7 +7,7 @@ function Hero() {
     <section
       id="home"
       aria-labelledby="hero-title"
-      className="relative isolate overflow-hidden bg-gradient-to-br from-white via-white to-lavender/40 pt-28 sm:pt-32"
+      className="relative isolate overflow-hidden bg-gradient-to-br from-white via-white to-lavender/40 pt-20 sm:pt-24"
     >
       <div
         aria-hidden="true"
