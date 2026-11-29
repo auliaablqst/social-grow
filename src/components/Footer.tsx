@@ -1,8 +1,7 @@
 import { ArrowUp, ArrowUpRight } from 'lucide-react'
 import Logo from './Logo'
+import PlatformIcon, { type PlatformIconName } from './PlatformIcon'
 import { siteConfig } from '../data/siteConfig'
-
-type PlatformIconName = 'whatsapp' | 'instagram' | 'tiktok'
 
 type PlatformLink = {
   label: string
@@ -49,39 +48,6 @@ const cardStyle =
 const linkStyle =
   'rounded-sm underline-offset-4 decoration-1 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy'
 
-function BrandIcon({ name }: { name: PlatformIconName }) {
-  return (
-    <svg
-      aria-hidden="true"
-      className="h-5 w-5 shrink-0"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      strokeWidth="1.7"
-    >
-      {name === 'whatsapp' ? (
-        <>
-          <path d="M20.2 11.6a8.2 8.2 0 0 1-12.1 7.2L4 20l1.2-3.8a8.2 8.2 0 1 1 15-4.6Z" />
-          <path d="M8.2 7.8c.2-.5.4-.5.7-.5h.6l.9 1.9c.1.3.1.5-.1.7l-.7.8a7 7 0 0 0 2.9 2.9l.8-.7c.2-.2.5-.2.7-.1l1.9.9c.3.1.4.4.3.7-.2.7-.6 1.2-1.3 1.5-.8.3-1.9.1-3.2-.5-2.1-1-3.8-2.7-4.6-4.6-.5-1.3-.5-2.3-.1-3Z" />
-        </>
-      ) : name === 'instagram' ? (
-        <>
-          <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-          <circle cx="12" cy="12" r="4" />
-          <circle cx="17.5" cy="6.8" r="0.8" fill="currentColor" />
-        </>
-      ) : (
-        <>
-          <path d="M14 4v10.2a3.3 3.3 0 1 1-2.5-3.2" />
-          <path d="M14 4c.5 2.8 2.2 4.4 5 4.6" />
-        </>
-      )}
-    </svg>
-  )
-}
-
 function MapArtwork() {
   return (
     <div
@@ -126,7 +92,7 @@ function Footer() {
   const mapsEmbedUrl = siteConfig.mapsEmbedUrl?.trim()
 
   return (
-    <footer className="border-t-2 border-navy bg-lavender px-5 py-12 text-navy lg:py-14">
+    <footer className="section-y border-t-2 border-navy bg-lavender px-5 text-navy">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-stretch">
           <div className="min-w-0 lg:col-span-4">
@@ -155,9 +121,12 @@ function Footer() {
                       href={link.href}
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label={`Buka ${link.label}`}
                       className={`${linkStyle} group flex min-h-11 items-center gap-3 text-sm`}
                     >
-                      <BrandIcon name={link.icon} />
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-lavender/50 text-navy">
+                        <PlatformIcon name={link.icon} />
+                      </span>
                       <span className="flex-1 group-hover:underline">
                         {link.label}
                       </span>
@@ -228,7 +197,7 @@ function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col gap-3 border-t border-navy/20 pt-5 text-sm sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-3 border-t border-navy/20 pt-5 text-sm md:mt-12 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Social Grow. All rights reserved.</p>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
             <p>Based in Indonesia · Working with brands everywhere</p>
