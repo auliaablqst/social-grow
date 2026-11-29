@@ -13,6 +13,22 @@
   --font-body: 'Poppins', sans-serif;
 }
 
+.section-y {
+  padding-block: 4rem;
+}
+
+@media (min-width: 48rem) {
+  .section-y {
+    padding-block: 5rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .section-y {
+    padding-block: 6rem;
+  }
+}
+
 :root {
   font-family: var(--font-body);
   color: var(--color-navy);
@@ -44,7 +60,7 @@ section#service,
 section#portofolio,
 section#review,
 section#contact {
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 4.5rem;
 }
 
 @media (prefers-reduced-motion: reduce) {
