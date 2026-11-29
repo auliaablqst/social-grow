@@ -1,17 +1,35 @@
 export type ServiceCardProps = {
   title: string
+  image: string
+  imageAlt: string
+  imageWidth: number
+  imageHeight: number
   description: string
   included: string[]
 }
 
-function ServiceCard({ title, description, included }: ServiceCardProps) {
+function ServiceCard({
+  title,
+  image,
+  imageAlt,
+  imageWidth,
+  imageHeight,
+  description,
+  included,
+}: ServiceCardProps) {
   return (
     <article className="flex h-full flex-col rounded-3xl bg-lavender p-5 sm:p-6">
-      <div
-        role="img"
-        aria-label={`Image placeholder for ${title}`}
-        className="aspect-[16/10] w-full rounded-2xl bg-lime"
-      />
+      <div className="aspect-[16/10] w-full overflow-hidden rounded-2xl">
+        <img
+          src={image}
+          alt={imageAlt}
+          loading="lazy"
+          decoding="async"
+          width={imageWidth}
+          height={imageHeight}
+          className="h-full w-full scale-[1.25] object-cover object-center transition-transform duration-300 motion-safe:hover:scale-[1.2875] motion-reduce:transition-none"
+        />
+      </div>
 
       <h3 className="mt-6 font-display text-2xl leading-tight text-navy sm:text-3xl">
         {title}
