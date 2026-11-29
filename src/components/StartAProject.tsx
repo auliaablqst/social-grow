@@ -8,7 +8,7 @@ function StartAProject() {
   return (
     <section
       aria-labelledby="start-project-title"
-      className="px-5 pb-16 pt-8 sm:pb-20"
+      className="section-y px-5"
     >
       <div className="mx-auto max-w-7xl">
         <div className="relative overflow-hidden rounded-[2.5rem] border-2 border-navy bg-lime p-6 shadow-[6px_6px_0_0_#0B0F5C] lg:p-14">

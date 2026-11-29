@@ -77,18 +77,18 @@ function Portfolio() {
     <section
       id="portofolio"
       aria-labelledby="portfolio-title"
-      className="px-5 py-20 sm:py-24 lg:py-28"
+      className="section-y px-5"
     >
       <div className="mx-auto max-w-7xl">
         <SectionLabel>Portofolio</SectionLabel>
         <h2
           id="portfolio-title"
-          className="mt-4 font-display text-[clamp(2.5rem,6vw,5rem)] leading-tight text-navy"
+          className="mt-3 font-display text-[clamp(2.5rem,6vw,5rem)] leading-tight text-navy"
         >
           Explore Our Latest Projects.
         </h2>
 
-        <div className="mt-8 grid gap-5 md:grid-cols-2 lg:gap-8">
+        <div className="mt-10 grid gap-5 md:mt-12 md:grid-cols-2 lg:gap-8">
           {projects.map((project) => (
             <article
               key={project.title}
@@ -111,7 +111,7 @@ function Portfolio() {
           ))}
         </div>
 
-        <div className="mt-8 grid gap-6 lg:gap-8">
+        <div className="mt-10 grid gap-6 md:mt-12 lg:gap-8">
           {projects.map((project) => (
             <article
               key={project.detailTitle}

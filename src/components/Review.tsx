@@ -33,27 +33,27 @@ function Review() {
     <section
       id="review"
       aria-labelledby="review-title"
-      className="bg-lavender"
+      className="section-y bg-lavender"
     >
-      <div className="relative px-5 py-20 sm:py-24">
+      <div className="relative px-5">
         <Starburst
           color="var(--color-periwinkle)"
           size={56}
           rotation={8}
           className="absolute right-7 top-7 sm:right-12 sm:top-10"
         />
-        <div className="mx-auto max-w-7xl pt-8 text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <SectionLabel>Review</SectionLabel>
           <h2
             id="review-title"
-            className="mx-auto mt-5 max-w-3xl font-display text-[clamp(2.5rem,6vw,4.5rem)] leading-tight text-navy"
+            className="mx-auto mt-3 max-w-3xl font-display text-[clamp(2.5rem,6vw,4.5rem)] leading-tight text-navy"
           >
             What Our Clients Say?
           </h2>
           <p className="mt-3 text-lg font-semibold text-navy sm:text-xl">
             Real Stories, Real Results
           </p>
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-navy sm:text-base">
+          <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-navy sm:text-base">
             Setiap kolaborasi membawa cerita dan hasil nyata. Simak pengalaman
             klien yang bertumbuh bersama Social Grow.
           </p>
@@ -61,7 +61,7 @@ function Review() {
       </div>
 
       <div
-        className="bg-violet-deep px-5 pb-20 pt-28 text-white sm:pb-24 sm:pt-32"
+        className="mt-10 bg-violet-deep px-5 pt-16 text-white md:mt-12 md:pt-20 lg:pt-24"
         style={{
           clipPath: 'polygon(0 12%, 100% 0, 100% 100%, 0 100%)',
         }}
@@ -71,7 +71,7 @@ function Review() {
             Hear It From Our Clients
           </h3>
 
-          <div className="mt-8 grid gap-5 md:grid-cols-3 lg:gap-8">
+          <div className="mt-10 grid gap-5 md:mt-12 md:grid-cols-3 lg:gap-8">
             {testimonials.map((testimonial) => (
               <article
                 key={testimonial.client}
