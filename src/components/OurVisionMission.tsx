@@ -11,18 +11,18 @@ function OurVisionMission() {
   return (
     <section
       aria-labelledby="vision-mission-title"
-      className="bg-lavender px-5 py-20 sm:py-24 lg:py-28"
+      className="section-y bg-lavender px-5"
     >
       <div className="mx-auto max-w-7xl">
         <SectionLabel>Our Visi Misi</SectionLabel>
         <h2
           id="vision-mission-title"
-          className="mt-4 font-display text-[clamp(2.75rem,6vw,5rem)] leading-none text-navy"
+          className="mt-3 font-display text-[clamp(2.75rem,6vw,5rem)] leading-none text-navy"
         >
           Our Visi Misi
         </h2>
 
-        <div className="mt-10 grid gap-6 lg:grid-cols-2 lg:gap-8">
+        <div className="mt-10 grid gap-6 md:mt-12 lg:grid-cols-2 lg:gap-8">
           <article className="flex flex-col">
             <h3 className="mb-4 font-display text-4xl text-navy">Visi</h3>
             <div className="flex flex-1 items-center justify-center rounded-3xl bg-periwinkle p-8 text-center text-white sm:p-10 lg:min-h-64">

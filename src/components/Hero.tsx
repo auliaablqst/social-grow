@@ -7,7 +7,7 @@ function Hero() {
     <section
       id="home"
       aria-labelledby="hero-title"
-      className="relative isolate overflow-hidden bg-gradient-to-br from-white via-white to-lavender/40 pt-20 sm:pt-24"
+      className="section-y relative isolate overflow-hidden bg-gradient-to-br from-white via-white to-lavender/40"
     >
       <div
         aria-hidden="true"
@@ -22,7 +22,7 @@ function Hero() {
         className="pointer-events-none absolute -right-36 top-1/4 z-0 h-72 w-72 rounded-full bg-lime/50 opacity-60 blur-[90px] sm:h-[26rem] sm:w-[26rem]"
       />
 
-      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-8 px-4 pb-10 sm:gap-10 sm:px-6 sm:pb-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:px-8 lg:pb-16">
+      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-8 px-5 sm:gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <div
             className="hero-entry inline-flex max-w-full items-center gap-2 rounded-full border border-lavender/70 bg-lavender/65 px-4 py-2 text-[11px] font-medium text-navy sm:text-xs"

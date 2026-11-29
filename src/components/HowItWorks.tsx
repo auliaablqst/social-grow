@@ -5,13 +5,13 @@ function HowItWorks() {
   return (
     <section
       aria-labelledby="how-it-works-title"
-      className="px-5 py-20 sm:py-24 lg:py-28"
+      className="section-y px-5"
     >
       <div className="mx-auto max-w-7xl">
         <SectionLabel>How it works</SectionLabel>
         <h2
           id="how-it-works-title"
-          className="mx-auto mt-8 max-w-5xl text-center font-display text-[clamp(1.75rem,4vw,2.75rem)] leading-tight text-navy"
+          className="mx-auto mt-3 max-w-5xl text-center font-display text-[clamp(1.75rem,4vw,2.75rem)] leading-tight text-navy"
         >
           Dari Ide Menjadi Strategi, Dari Strategi Menjadi Aksi.
         </h2>
@@ -21,7 +21,7 @@ function HowItWorks() {
           digital yang tepat.
         </p>
 
-        <ol className="mt-14 grid gap-8 md:grid-cols-4 md:gap-0">
+        <ol className="mt-10 grid gap-8 md:mt-12 md:grid-cols-4 md:gap-0">
           {howItWorksSteps.map((step, index) => (
             <li
               key={step.title}
