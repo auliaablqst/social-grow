@@ -1,8 +1,6 @@
 import Starburst from './ui/Starburst'
 import ContactCard from './ContactCard'
-import OfficeCard from './OfficeCard'
 import StepsCard from './StepsCard'
-import { siteConfig } from '../data/siteConfig'
 
 function StartAProject() {
   return (
@@ -23,12 +21,9 @@ function StartAProject() {
             className="pointer-events-none absolute bottom-[-12px] left-[-12px] z-0"
           />
 
-          <div className="relative z-10 grid items-center gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
+          <div className="relative z-10 grid items-stretch gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
             <ContactCard />
-            <div className="min-w-0 space-y-4">
-              <StepsCard />
-              {siteConfig.address?.trim() && <OfficeCard />}
-            </div>
+            <StepsCard />
           </div>
         </div>
       </div>

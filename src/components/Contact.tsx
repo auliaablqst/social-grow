@@ -1,4 +1,5 @@
 import Button from './ui/Button'
+import { siteConfig } from '../data/siteConfig'
 
 function Contact() {
   return (
@@ -31,6 +32,19 @@ function Contact() {
           >
             Let&apos;s Grow Together
           </Button>
+          {siteConfig.instagram?.trim() && (
+            <p className="mt-4 text-sm text-navy">
+              Atau kunjungi kami di Instagram{' '}
+              <a
+                href={siteConfig.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+              >
+                @socia.lgroww
+              </a>
+            </p>
+          )}
         </div>
       </div>
     </section>
