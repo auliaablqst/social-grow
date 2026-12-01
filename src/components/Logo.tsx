@@ -2,12 +2,13 @@ import logoImage from '../assets/logo.png'
 
 type LogoProps = {
   className?: string
-  size?: 'sm' | 'md'
+  size?: 'sm' | 'md' | 'lg'
 }
 
 const logoSizes = {
   sm: 'h-7 sm:h-8',
   md: 'h-10 sm:h-12',
+  lg: 'h-16 sm:h-[4.5rem]',
 }
 
 function Logo({ className = '', size = 'sm' }: LogoProps) {
