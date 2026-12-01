@@ -48,10 +48,9 @@ export const services: Service[] = [
     description:
       'Strategi berbasis tujuan brand untuk memperkuat jangkauan dan pertumbuhan digital.',
     included: [
-      'Audit akun dan kompetitor',
-      'Riset audiens dan platform',
-      'Pilar konten dan arah komunikasi',
-      'Rekomendasi dan evaluasi performa',
+      'Basic: Analisis Akun dan Identifikasi Target Audiens',
+      'Standard: Analisis Akun, Riset Kompetitor, Target Audiens',
+      'Premium: Analisis Akun, Riset Kompetitor, Target Audiens, dan Content Pillar',
     ],
     image: socialMediaStrategyImage,
     imageAlt: 'Ilustrasi layanan Social Media Strategy',
